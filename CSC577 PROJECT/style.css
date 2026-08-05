@@ -1,0 +1,149 @@
+body {
+    background: #ffe4ec;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    background-image: url('image/background.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    /* The pink overlay for pastel effect */
+    position: relative;
+    background-color: #ffe4ec;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(255, 228, 236, 0.3); /* lighter pastel pink overlay for more visible background */
+    z-index: -1;
+    pointer-events: none;
+}
+
+.nav-menu {
+    background: #f8bbd0;
+    padding: 16px 0;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    box-shadow: 0 2px 8px rgba(248, 187, 208, 0.1);
+}
+
+.nav-btn {
+    background: #fff0f6;
+    color: #ad1457;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 24px;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1px 4px rgba(173, 20, 87, 0.05);
+}
+
+.nav-btn:hover {
+    background: #f8bbd0;
+    color: #880e4f;
+}
+
+.form-container, .page-container {
+    background: #fff0f6;
+    max-width: 420px;
+    margin: 48px auto;
+    padding: 38px 32px 32px 32px;
+    border-radius: 22px;
+    box-shadow: 0 4px 24px rgba(248, 187, 208, 0.18);
+    border: 1.5px solid #f8bbd0;
+}
+
+h2 {
+    color: #ad1457;
+    margin-bottom: 28px;
+    font-size: 2em;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+}
+h3 {
+    color: #ad1457;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    color: #ad1457;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 22px;
+    border: 1.5px solid #f8bbd0;
+    border-radius: 10px;
+    background: #fff;
+    font-size: 1.05em;
+    transition: border 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1px 6px rgba(248, 187, 208, 0.08);
+    appearance: none;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+select:focus {
+    border: 2px solid #ad1457;
+    outline: none;
+    box-shadow: 0 2px 12px rgba(173, 20, 87, 0.10);
+}
+
+button[type="submit"], button, .btn {
+    background: linear-gradient(90deg, #f8bbd0 0%, #ffe4ec 100%);
+    color: #ad1457;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 28px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    margin-top: 10px;
+    box-shadow: 0 2px 12px rgba(248, 187, 208, 0.13);
+    letter-spacing: 0.5px;
+    display: block;
+    width: 100%;
+}
+
+button[type="submit"]:hover, button:hover, .btn:hover {
+    background: linear-gradient(90deg, #ad1457 0%, #f8bbd0 100%);
+    color: #fff0f6;
+    box-shadow: 0 4px 18px rgba(173, 20, 87, 0.13);
+}
+
+p {
+    color: #6d214f;
+    text-align: center;
+    font-size: 1.05em;
+}
+
+select {
+    background: #fff0f6 url('data:image/svg+xml;utf8,<svg fill="%23ad1457" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>') no-repeat right 12px center/18px 18px;
+}
+
+.form-container .btn {
+    display: block;
+    margin: 0 auto 10px auto;
+    width: fit-content;
+}
+
+.btn {
+    text-decoration: none !important;
+} 
